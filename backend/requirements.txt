@@ -19,7 +19,7 @@ sentence-transformers==2.2.2
 python-dotenv==1.0.0
 requests==2.31.0
 pyjwt==2.8.0
-numpy==1.24.3
+numpy>=1.26.4
 
 # Optional - for better PDF processing
 pdfplumber==0.10.3  # Better PDF text extraction
